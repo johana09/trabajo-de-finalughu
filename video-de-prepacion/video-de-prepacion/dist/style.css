@@ -1,0 +1,54 @@
+.body{
+    font-family: Arial, sans-serif;
+    margin: 10;
+    padding: 30;
+  font-size: 14px;
+  font-weight: 500;
+}
+header{
+  text-align: center;
+      background-color: #B4DEDE;
+}
+.rojas{
+    background: #BCF5F5;
+    padding: 20px;
+    border-radius: 10px;
+}
+.mole{
+  background: #A1EDED;
+    padding: 20px;
+    border-radius: 10px;
+}
+.suizas{
+  background: #81DBDB;
+    padding: 20px;
+    border-radius: 10px;
+}
+.potosinas{
+  background: #78CFCF;
+    padding: 20px;
+    border-radius: 10px;
+}
+.mineras{
+  background: #5FC7C7;
+    padding: 20px;
+    border-radius: 10px;
+}
+.contenedor{
+  display: flex;
+  
+  gap: 5px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+.contenedordos{
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  justify-content: flex-start;
+}
+.contenedortres{
+  display: felx;
+  gap: 5px;
+  justify-content: flex-start;
+}

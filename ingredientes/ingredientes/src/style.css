@@ -1,0 +1,123 @@
+.body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+header{
+  text-align: center;
+      background-color: #2BFFF6;
+}
+.rojas{
+  width: 45%;
+    box-sizing: border-box;
+margin-right: auto;
+  margin-top: 10px; 
+   border: 10px inset gray;
+  border-radius: 80px;
+}
+.rojas ul{
+  background-color: #CCFFFA;
+  color: black;
+  margin: 0px;
+    padding: 30px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 13px !important;
+  }
+.mole{
+  width: 45%;
+    box-sizing: border-box;
+margin-right: auto;
+  margin-top: 10px; 
+   border: 10px inset gray;
+  border-radius: 80px;
+}
+.mole ul{
+  background-color: #ABFFF9;
+  color: black;
+  margin: 0px;
+    padding: 30px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 14.1px !important;
+  }
+.contenedor{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+.zuisas{
+  width: 45%;
+    box-sizing: border-box;
+margin-right: auto;
+  margin-top: 10px; 
+   border: 10px inset gray;
+  border-radius: 80px;
+}
+.zuisas ul{
+  background-color: #2BFFF6
+;
+  color: black;
+  margin: 0px;
+    padding: 30px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 13px !important;
+  }
+.potosinas{
+  width: 45%;
+    box-sizing: border-box;
+margin-right: auto;
+  margin-top: 10px; 
+   border: 10px inset gray;
+  border-radius: 80px;
+}
+.potosinas ul{
+  background-color: #2BFFF6;
+  color: black;
+  margin: 0px;
+    padding: 30px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 14px !important;
+  }
+.contenedordos{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+.mineras{
+  width: 45%;
+    box-sizing: border-box;
+  margin-center: center;
+  margin-top: 10px; 
+   border: 10px inset gray;
+  border-radius: 80px;
+}
+.mineras ul{
+  background-color: #29E6DE;
+  color: black;
+  margin: 0px;
+    padding: 30px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 13px !important;
+  }
+.contenedortres{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  box-sizing: border-box;
+}

@@ -1,0 +1,121 @@
+.body{
+    font-family: Arial, sans-serif, roboto;
+    margin: 0;
+    padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+header {
+    background-image: url("https://img.freepik.com/fotos-premium/enchiladas-mexicanas-pollo-verduras-maiz-frijoles-salsa-tomate-queso-sobre-fondo-negro_271231-10.jpg");
+  text-align: center;
+  background-size: cover;
+  height: 300px;
+  margin: auto;
+  color: white
+}
+.h1{
+  color: #F2ED1D;
+  text-align: center;
+  font-size: 24px;
+}
+.uno{
+  width: 45%;
+    box-sizing: border-box;
+margin-right: auto;
+  margin-top: 30px; 
+   border: 10px inset gray;
+  border-radius: 70px;
+}
+.uno ul{
+  background-image: url("https://guerrerotortillas.com/wp-content/uploads/2021/04/enchiladas-rojas-1.jpg");
+  color: black;
+  margin: 0px;
+    padding: 40px;
+ display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box;
+   font-size: 13px !important;
+  }
+.dos{
+  width: 45%;
+margin-left:auto;
+  margin-top: 30px;
+     border: 10px inset gray;
+  border-radius: 70px;
+}
+.dos ul{
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/072/894/734/small/traditional-mexican-beef-enchiladas-with-mole-sauce-pico-de-gallo-and-horchata-photo.jpeg");
+  color: #F8F9FA;
+  margin: 0px;
+    padding: 33px;
+  display: inline-block;
+  border-radius: 60px;
+  box-sizing: border-box; 
+  font-size: 13px !important;
+}
+.contenedor{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+.tres{
+  width: 30%;
+  margin-right: auto;
+  margin-top: 40px;
+    border: 10px inset gray;
+  border-radius: 70px;
+}
+.tres ul{
+  background-image: url("https://thumbs.dreamstime.com/b/enchiladas-verdes-mexicanas-con-queso-fundido-tambi%C3%A9n-llamadas-suizas-tradicionales-sobre-fondo-de-madera-200725049.jpg");
+  color: black;
+  margin: 0px;
+    padding: 56px;
+   display: inline-block;
+    border-radius: 60px;
+   font-size: 13px !important;
+}
+  .cuatro{
+  width: 30%;
+margin-left:auto;
+  margin-top: 40px;
+  border: 10px inset gray;
+  border-radius: 70px;
+}
+.cuatro ul{
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVSZ9InvHGfbO0ZjHrgmRknXL4ViG_xPba3A&s");
+  color: #000;
+  margin-top: 50px;
+    padding: 20px;
+  display: inline-block;
+  border-radius: 50px;
+margin: auto;
+  box-sizing: border-box;
+   font-size: 14px !important;
+}
+.cinco{
+  width: 30%;
+margin-left:auto;
+  margin-top: 40px;
+  border: 10px inset gray;
+  border-radius: 70px;
+}
+.cinco ul{
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD53oLl_7U-yArWCUeXwG-oU3-97ag7B5i_g&s");
+  color: white;
+  margin-top: 50px;
+    padding: 20px;
+  display: inline-block;
+  border-radius: 50px;
+margin: auto;
+  box-sizing: border-box;
+   font-size: 14px !important;
+}
+
+.contenedordos{
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  justify-content: flex-start;
+}
